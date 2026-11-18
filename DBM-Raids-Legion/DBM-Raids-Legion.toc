@@ -29,12 +29,12 @@
 ## Version: @project-version@
 
 localization.en.lua
-localization.cn.lua
-localization.de.lua
-localization.tw.lua
-localization.es.lua
-localization.kr.lua
-localization.ru.lua
+localization.cn.lua [AllowLoadTextLocale zhCN]
+localization.de.lua [AllowLoadTextLocale deDE]
+localization.tw.lua [AllowLoadTextLocale zhTW]
+localization.es.lua [AllowLoadTextLocale esES, esMX]
+localization.kr.lua [AllowLoadTextLocale koKR]
+localization.ru.lua [AllowLoadTextLocale ruRU]
 
 AntorusBurningThrone\Garothi.lua
 AntorusBurningThrone\HoundsofSargeras.lua
