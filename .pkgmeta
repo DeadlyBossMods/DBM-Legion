@@ -1,6 +1,9 @@
 package-as: DBM-Raids-Legion
 enable-nolib-creation: no
 
+required-dependencies:
+  - deadly-boss-mods
+
 move-folders:
     DBM-Raids-Legion/DBM-BrokenIsles: DBM-BrokenIsles
     DBM-Raids-Legion/DBM-Raids-Legion: DBM-Raids-Legion
