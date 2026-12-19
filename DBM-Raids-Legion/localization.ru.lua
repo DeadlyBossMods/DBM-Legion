@@ -84,7 +84,7 @@ L:SetOptionLocalization({
 L= DBM:GetModLocalization(1829)
 
 L:SetTimerLocalization({
-	OrbsTimerText		= "След. Сферы (%d-%s)"
+	OrbsTimerText		= "След. сферы (%d-%s)"
 })
 
 L:SetMiscLocalization({
@@ -283,10 +283,10 @@ L:SetOptionLocalization({
 L= DBM:GetModLocalization(2025)
 
 L:SetTimerLocalization({
-	timerObfuscator		=	"След. Маскировщик (%s)",
-	timerDestructor 	=	"След. Разрушитель (%s)",
-	timerPurifier 		=	"След. Чистильщик (%s)",
-	timerBats	 		=	"След. Летучие мыши (%s)"
+	timerObfuscator		=	"След. маскировщик (%s)",
+	timerDestructor 	=	"След. разрушитель (%s)",
+	timerPurifier 		=	"След. чистильщик (%s)",
+	timerBats	 		=	"След. летучие мыши (%s)"
 })
 
 L:SetOptionLocalization({
