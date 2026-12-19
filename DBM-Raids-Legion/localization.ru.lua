@@ -380,7 +380,7 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2031)
 
 L:SetTimerLocalization({
-	timerSargSentenceCD	= "Восст. Приговора (%s)"
+	timerSargSentenceCD	= "Восст. приговора (%s)"
 })
 
 L:SetOptionLocalization({
